@@ -1,0 +1,63 @@
+:root{--accent:#f7931a;--muted:#666}
+*{box-sizing:border-box}
+body{font-family:Inter,system-ui,Segoe UI,Arial,sans-serif;margin:0;background:#f7f7f8;color:#111}
+.container{max-width:900px;margin:0 auto;padding:1rem}
+.site-header{background:linear-gradient(90deg,var(--accent),#c76c00);color:#fff;padding:1rem 0}
+.site-header h1{margin:0;font-size:1.25rem}
+.site-header nav{margin-top:8px}
+.site-header nav a{color:#fff;margin-right:12px;text-decoration:none;padding:0.4rem 0.8rem;border-radius:4px;transition:background-color 0.3s,color 0.3s}
+.site-header nav a:hover{background-color:#c76c00;color:#fff}
+.hero{padding:2rem 0}
+.btn{display:inline-block;padding:0.5rem 0.9rem;background:var(--accent);color:#fff;border-radius:6px;text-decoration:none;border:none;cursor:pointer}
+.features{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem}
+.card{background:#fff;padding:1rem;border-radius:8px;box-shadow:0 1px 3px rgba(0,0,0,0.06)}
+label{display:block;margin-top:8px}
+input[type="number"],input[type="date"]{width:100%;padding:8px;margin-top:6px;border:1px solid #ddd;border-radius:6px}
+.muted{color:var(--muted);font-size:0.95rem}
+.site-footer{padding:1rem 0;text-align:center;color:var(--muted);margin-top:20px}
+.toast-container {
+  position: fixed;
+  right: 1rem;
+  bottom: 1rem;
+  display:flex;
+  flex-direction:column;
+  gap:.5rem;
+  z-index:1000;
+}
+.toast {
+  background:#333;
+  color:#fff;
+  padding:.6rem .9rem;
+  border-radius:6px;
+  box-shadow:0 6px 16px rgba(0,0,0,.12);
+  display:flex;
+  align-items:center;
+  gap:.6rem;
+}
+.toast.success { background:#2f855a; }
+
+/* Example CSS for improvements */
+.card {
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+.card:hover {
+  transform: scale(1.05);
+  background-color: #f9f9f9;
+}
+.nav-link:hover {
+  text-decoration: underline;
+  color: #ff9900;
+}
+.hero-button {
+  padding: 12px 24px;
+  font-size: 1.2rem;
+  border-radius: 6px;
+  background-color: #ff9900;
+  color: white;
+  transition: background-color 0.2s ease;
+}
+.hero-button:hover {
+  background-color: #e68a00;
+}
